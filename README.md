@@ -1,3 +1,5 @@
+
+
 # ADP Copy & Paste
 
 Chrome Extension to easily copy and paste rows in ADP > My Timecard
@@ -7,6 +9,8 @@ Chrome Extension to easily copy and paste rows in ADP > My Timecard
 Special thanks to http://nolaborables.com.ar for providing the Holidays in Argentina
 
 GitHub repository: https://github.com/pjnovas/nolaborables
+
+You can select the country in the extension options.
 
 ## Where can I find the chrome extension?
 
